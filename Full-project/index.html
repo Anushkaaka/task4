@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Full Project Implementation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Akanksha Gadela</h1>
+    <nav>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#todo">To-Do App</a>
+        <a href="#products">Products</a>
+    </nav>
+</header>
+
+<!-- ================= PORTFOLIO SECTION ================= -->
+
+<section id="portfolio">
+    <h2>My Portfolio</h2>
+    <p>I am a Software Engineering student passionate about Web Development.</p>
+
+    <div class="card-container">
+        <div class="card">Modern Calculator</div>
+        <div class="card">Login Authentication</div>
+        <div class="card">Basic To-Do App</div>
+    </div>
+</section>
+
+<!-- ================= TODO SECTION ================= -->
+
+<section id="todo">
+    <h2>To-Do List</h2>
+    <input type="text" id="taskInput" placeholder="Enter task">
+    <button onclick="addTask()">Add</button>
+    <ul id="taskList"></ul>
+</section>
+
+<!-- ================= PRODUCT SECTION ================= -->
+
+<section id="products">
+    <h2>Product Listing</h2>
+
+    <select id="categoryFilter" onchange="filterProducts()">
+        <option value="all">All Categories</option>
+        <option value="electronics">Electronics</option>
+        <option value="clothing">Clothing</option>
+    </select>
+
+    <select id="sortOption" onchange="sortProducts()">
+        <option value="default">Sort By</option>
+        <option value="low">Price: Low to High</option>
+        <option value="high">Price: High to Low</option>
+    </select>
+
+    <div id="productList" class="card-container"></div>
+</section>
+
+<footer>
+    <p>© 2026 Full Project Implementation</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
